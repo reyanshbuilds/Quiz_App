@@ -1,6 +1,5 @@
 # ---------------------------------------------------------
 # Challenge           : International Python Olympaid
-# Name                : Reyansh Patel
 # Project             : Modern Interactive Quiz App
 # Programming Language: Python
 # User interface      : Streamlit
