@@ -1,7 +1,4 @@
 # ---------------------------------------------------------
-# Challenge           : International Python Olympaid
-# Name                : Reyansh Patel
-# Age                 : 12 Years
 # Project             : Modern Interactive Quiz App
 # Programming Language: Python
 # User interface      : Streamlit
@@ -18,7 +15,6 @@
 #                       For Loops
 #                       Advanced HTML
 #                       Many varibles from st.session_state
-#                       JSON file for storing credentials
 # ---------------------------------------------------------
 import streamlit as st
 import json
